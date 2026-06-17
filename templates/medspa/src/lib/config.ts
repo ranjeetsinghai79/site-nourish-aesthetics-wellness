@@ -2,162 +2,61 @@ import type { SiteConfig } from "@core/web/types"
 
 export const config: SiteConfig = {
   business: {
-  city: "Tracy",
-  theme: "slate",
-  niche: "medspa",
-  name: "Lumière Med Spa",
-  tagline: "Where Science Meets Beauty.",
-  phone: "(555) 456-7890",
-  phoneHref: "tel:+15554567890",
-  email: "hello@lumieremedspa.com",
-  address: "Tracy, California",
-  serviceAreas: ["Tracy", "Stockton", "Manteca", "Mountain House", "Dublin", "Pleasanton"],
-  license: "CA MED #98765",
-  since: "2015",
-  google_rating: "5.0",
-  review_count: "234",
-  emergency: false,
-  social: {
-    google: "https://google.com",
-    yelp: "https://yelp.com",
-    facebook: "https://facebook.com",
+    name: "Nourish Aesthetics & Wellness",
+    tagline: "Rejuvenate Your Skin, Renew Your Confidence",
+    phone: "(704) 555-0123",
+    phoneHref: "tel:+17045550123",
+    email: "Findme@nourishsuite.com",
+    address: "123 Wellness Way",
+    city: "Charlotte",
+    serviceAreas: ["Charlotte", "Huntersville", "Cornelius"],
+    license: "NC Medical Board Licensed",
+    since: "2023",
+    google_rating: "4.9",
+    review_count: "200",
+    emergency: false,
+    theme: "navy",
+    niche: "medspa",
   },
-},
 
   services: [
-  {
-    icon: "sparkles",
-    title: "Botox & Fillers",
-    desc: "Natural-looking wrinkle reduction and volume restoration. Board-certified injectors. Results you'll love.",
-    urgent: false,
-  },
-  {
-    icon: "zap",
-    title: "Laser Hair Removal",
-    desc: "Permanent hair reduction on all skin types. 6-session packages with dramatic, lasting results.",
-    urgent: false,
-  },
-  {
-    icon: "droplets",
-    title: "HydraFacial",
-    desc: "Deep cleanse, extract, and hydrate in 30 minutes. Instant glow. Zero downtime. A client favorite.",
-    urgent: false,
-  },
-  {
-    icon: "sun",
-    title: "Chemical Peels",
-    desc: "Resurface and renew with medical-grade peels. Treat acne, hyperpigmentation, and fine lines.",
-    urgent: false,
-  },
-  {
-    icon: "activity",
-    title: "Microneedling",
-    desc: "Stimulate collagen naturally. Treats scars, texture, and signs of aging. PRP add-on available.",
-    urgent: false,
-  },
-  {
-    icon: "star",
-    title: "Body Contouring",
-    desc: "Non-surgical fat reduction and skin tightening. Sculpt your silhouette without surgery or downtime.",
-    urgent: false,
-  },
-],
+    { icon: "sparkles", title: "Aerolase Laser", desc: "Advanced laser treatment for various skin concerns, delivering clear, radiant results.", urgent: false },
+    { icon: "scissors", title: "Neurotoxin Injections", desc: "Smooth fine lines and wrinkles with expertly administered Botox and Xeomin.", urgent: false },
+    { icon: "droplets", title: "Dermal Fillers", desc: "Restore volume, enhance contours, and reduce wrinkles for a youthful appearance.", urgent: false },
+    { icon: "heart", title: "Hydrafacials", desc: "Deeply cleanse, extract, and hydrate your skin for an instant glow and lasting health.", urgent: false },
+    { icon: "shield-check", title: "Chemical Peels", desc: "Reveal smoother, brighter skin by removing damaged outer layers.", urgent: false },
+    { icon: "star", title: "Microneedling with PRP", desc: "Stimulate collagen production and enhance skin regeneration using your body's own plasma.", urgent: false }
+  ],
 
   testimonials: [
-  {
-    name: "Amanda W.",
-    location: "Tracy, CA",
-    stars: 5,
-    text: "My Botox looks so natural — exactly what I wanted. The injector took so much time to understand my goals. I've been coming back every 4 months for 2 years.",
-  },
-  {
-    name: "Priya K.",
-    location: "Stockton, CA",
-    stars: 5,
-    text: "Laser hair removal changed my life. After 6 sessions, I'm basically hair-free. The staff made me feel comfortable the entire time.",
-  },
-  {
-    name: "Rachel D.",
-    location: "Dublin, CA",
-    stars: 5,
-    text: "Monthly HydraFacials have completely transformed my skin. I get compliments constantly. Worth every single penny.",
-  },
-],
+    { name: "Sarah L.", location: "Charlotte, NC", stars: 5, text: "I had my first Hydrafacial at Nourish Aesthetics & Wellness last month, and my skin has never felt so clean and refreshed! The esthetician was incredibly knowledgeable and made me feel so comfortable. I've already booked my next appointment!" },
+    { name: "Michael P.", location: "Huntersville, NC", stars: 5, text: "The Neurotoxin injections here are fantastic. No downtime, and the results are incredibly natural. I appreciate the professional and friendly staff who always make sure I understand the process and feel at ease. Highly recommend!" },
+    { name: "Jessica R.", location: "Cornelius, NC", stars: 5, text: "I recently tried the Dermal Fillers for my lips, and I'm absolutely thrilled with the outcome. They look perfectly plump and natural, just what I wanted. The team at Nourish Aesthetics is truly skilled and attentive to detail. A wonderful experience from start to finish." }
+  ],
 
   trustBadges: [
-  "Board-Certified Providers",
-  "FDA-Approved Treatments",
-  "Medical-Grade Products",
-  "Free Consultations",
-  "Financing Available",
-  "5-Star Rated on Google",
-],
+    "NC Medical Board Licensed", "Experienced Injectors", "5-Star Rated", "Personalized Care", "Advanced Technology"
+  ],
 
   stats: [
-  {
-    "value": 5,
-    "label": "Google Rating",
-    "suffix": "★",
-    "decimals": 1
-  },
-  {
-    "value": 1170,
-    "label": "Jobs Done",
-    "suffix": "+",
-    "decimals": 0
-  },
-  {
-    "value": 11,
-    "label": "Yrs Experience",
-    "suffix": "+",
-    "decimals": 0
-  }
-],
+    { value: 4.9, label: "Google Rating", suffix: "★", decimals: 1 },
+    { value: 500, label: "Happy Clients", suffix: "+", decimals: 0 },
+    { value: 10, label: "Years Combined Experience", suffix: "+", decimals: 0 }
+  ],
 
   reasons: [
-  {
-    "icon": "clock",
-    "title": "Fast Response",
-    "desc": "Same-day service when you need it. We don't keep customers waiting."
-  },
-  {
-    "icon": "dollar-sign",
-    "title": "Upfront Pricing",
-    "desc": "Quote before work starts. The number we say is the number you pay."
-  },
-  {
-    "icon": "award",
-    "title": "Certified Professionals",
-    "desc": "Licensed, insured, and trained. Real expertise on every job."
-  },
-  {
-    "icon": "thumbs-up",
-    "title": "Satisfaction Guarantee",
-    "desc": "100% happy or we come back and make it right. No questions asked."
-  },
-  {
-    "icon": "phone",
-    "title": "AI Reception 24/7",
-    "desc": "AI concierge books treatments, answers service questions, and collects reviews via call, text, or WhatsApp. Available 24/7, never a wait."
-  },
-  {
-    "icon": "truck",
-    "title": "Fully Equipped",
-    "desc": "Trucks stocked with everything needed. First-visit completion rate above 90%."
-  }
-],
+    { icon: "award", title: "Certified Professionals", desc: "Our team consists of highly trained and certified aesthetic specialists dedicated to your care." },
+    { icon: "sparkles", title: "Cutting-Edge Treatments", desc: "We utilize the latest in aesthetic technology and techniques for superior results." },
+    { icon: "heart", title: "Personalized Treatment Plans", desc: "Every client receives a customized plan tailored to their unique skin goals and needs." },
+    { icon: "shield-check", title: "Safe & Sterile Environment", desc: "Your safety and comfort are our top priorities in our meticulously maintained facility." },
+    { icon: "thumbs-up", title: "Exceptional Client Care", desc: "We pride ourselves on providing a warm, welcoming, and supportive experience for every visit." },
+    { icon: "star", title: "Visible, Lasting Results", desc: "Experience transformative outcomes that enhance your natural beauty and confidence." }
+  ],
 
-  formServiceOptions: [
-  "Botox & Fillers",
-  "Laser Hair Removal",
-  "HydraFacial",
-  "Chemical Peels",
-  "Microneedling",
-  "Body Contouring"
-],
+  formServiceOptions: ["Aerolase Laser", "Neurotoxin Injections", "Dermal Fillers", "Hydrafacials", "Chemical Peels", "Microneedling with PRP"]
 }
 
-// Backward compat re-exports
+// Backward-compat re-exports
 export const BUSINESS = config.business
 export const SERVICES = config.services!
 export const TESTIMONIALS = config.testimonials!
